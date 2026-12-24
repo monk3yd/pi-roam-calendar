@@ -3,6 +3,10 @@
 	"version": "0.1.0",
 	"description": "Unified Pi Roam calendar hub with local events, recurrence, .ics import/export & subscriptions, agent tools, and extensible connector architecture.",
 	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/monk3yd/pi-roam-calendar.git"
+	},
 	"type": "module",
 	"keywords": [
 		"pi-roam-plugin"

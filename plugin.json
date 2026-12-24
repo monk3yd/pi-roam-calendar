@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "monk3yd.calendar",
+	"version": "0.1.0",
+	"title": "Calendar",
+	"description": "Unified Pi Roam calendar hub with local events, recurrence, .ics import/export & subscriptions, agent tools, and extensible connector architecture."
+}
